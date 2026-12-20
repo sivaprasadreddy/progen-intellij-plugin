@@ -4,7 +4,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 ## Overview
 
-An IntelliJ IDEA plugin to generate Spring Boot applications using sbgen CLI.
+An IntelliJ IDEA plugin to generate Spring Boot applications using the progen CLI.
 
 ## Build & Run Commands
 
@@ -16,8 +16,3 @@ An IntelliJ IDEA plugin to generate Spring Boot applications using sbgen CLI.
 ./gradlew test           # Run tests
 ./gradlew clean          # Clean build outputs
 ```
-
-## Key Configuration Files
-
-- `build.gradle.kts` — Uses `org.jetbrains.intellij.platform` v2.13.1, targets IntelliJ 2025.1.7 (build 251+), Java 21 toolchain.
-- `src/main/resources/META-INF/plugin.xml` — Plugin descriptor with action and extension point registration.

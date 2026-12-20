@@ -1,8 +1,8 @@
 <idea-plugin>
     <!-- Unique id for this plugin. -->
-    <id>dev.sivalabs.bootup.plugin</id>
+    <id>dev.sivalabs.progen.plugin</id>
     <!-- Text to display as the name on Settings | Plugin page -->
-    <name>BootUp</name>
+    <name>Progen</name>
     <!-- Text to display as company information on Settings | Plugin page -->
     <vendor url="https://sivalabs.dev">SivaLabs</vendor>
 
@@ -29,7 +29,10 @@
     </actions>
 
     <extensions defaultExtensionNs="com.intellij">
-
+        <!-- "Progen" generator in File | New | Project... and File | New | Module... -->
+        <moduleBuilder builderClass="dev.sivalabs.progen.plugin.ProgenModuleBuilder"
+                       id="dev.sivalabs.progen"
+                       order="first"/>
     </extensions>
 
 </idea-plugin>

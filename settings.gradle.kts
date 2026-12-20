@@ -1,1 +1,1 @@
-rootProject.name = "bootup-intellij-plugin"
+rootProject.name = "progen-intellij-plugin"
